@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Light Mode Theme Overrides */
+.light {
+  background-color: #f4f4f5 !important;
+  color: #18181b !important;
+}
+
+/* Base structural panels */
+.light header {
+  background-color: #ffffff !important;
+  border-color: #e4e4e7 !important;
+}
+
+.light aside {
+  background-color: #ffffff !important;
+  border-color: #e4e4e7 !important;
+}
+
+.light main {
+  background-color: #fafafa !important;
+}
+
+/* Dynamic container background overrides */
+.light .bg-\[\#050507\] { background-color: #fafafa !important; }
+.light .bg-\[\#0c0c0e\] { background-color: #ffffff !important; }
+.light .bg-\[\#121214\] { background-color: #f4f4f5 !important; }
+.light .bg-\[\#131316\] { background-color: #ffffff !important; }
+.light .bg-\[\#18181b\] { background-color: #f4f4f5 !important; }
+.light .bg-\[\#09090b\] { background-color: #e4e4e7 !important; }
+.light .bg-black\/80 { background-color: rgba(255, 255, 255, 0.9) !important; }
+
+/* Text color overrides */
+.light .text-white { color: #09090b !important; }
+.light .text-\[\#e4e4e7\] { color: #27272a !important; }
+.light .text-\[\#a1a1aa\] { color: #3f3f46 !important; }
+.light .text-\[\#71717a\] { color: #71717a !important; }
+
+/* Input fields overrides */
+.light input[type="text"] {
+  background-color: #f4f4f5 !important;
+  border-color: #d4d4d8 !important;
+  color: #09090b !important;
+}
+.light input[type="text"]:focus {
+  border-color: #4f46e5 !important;
+}
+
+/* Border overrides */
+.light .border-\[\#27272a\] { border-color: #e4e4e7 !important; }
+.light .border-\[\#3f3f46\] { border-color: #d4d4d8 !important; }
+.light .border-dashed { border-color: #a1a1aa !important; }
+
+/* Drag zones */
+.light .bg-\[\#131316\].border-\[\#27272a\] {
+  background-color: #fafafa !important;
+  border-color: #e4e4e7 !important;
+}
+
+/* Cards & Buttons */
+.light .bug-card {
+  background-color: #f4f4f5 !important;
+  border-color: #e4e4e7 !important;
+}
+.light .bug-card:hover {
+  background-color: #ebf5ff !important;
+  border-color: #3b82f6 !important;
+}
+.light .bug-id {
+  background-color: #e4e4e7 !important;
+  color: #4f46e5 !important;
+}
+.light .bug-fix {
+  background-color: #f0fdf4 !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+  color: #15803d !important;
+}
+
+/* Hover effects */
+.light .hover\:bg-\[\#121214\]:hover { background-color: #f4f4f5 !important; }
+.light .hover\:bg-\[\#18181b\]:hover { background-color: #e4e4e7 !important; }
+.light .hover\:bg-\[\#27272a\]:hover { background-color: #e4e4e7 !important; }
+.light .hover\:border-indigo-500\/30:hover { border-color: rgba(79, 70, 229, 0.5) !important; }
+.light .hover\:text-white:hover { color: #09090b !important; }
+
+/* Visualizer grid and cards */
+.light .visualizer-container {
+  background-color: #ffffff !important;
+  border-color: #d4d4d8 !important;
+  box-shadow: 0 4px 20px -2px rgba(0,0,0,0.05);
+}
+.light .h-9.px-4.rounded-md.bg-\[\#18181b\] {
+  background-color: #e4e4e7 !important;
+  color: #71717a !important;
+  border-color: #d4d4d8 !important;
+}
+
+/* Loader modal */
+.light .bg-\[\#050507\]\/90 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Circle matching percentage background */
+.light circle.stroke-\[\#18181b\] {
+  stroke: #e4e4e7 !important;
+}
+.light .percent {
+  color: #09090b !important;
+}

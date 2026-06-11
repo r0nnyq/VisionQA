@@ -1,0 +1,6 @@
+{
+  "name": "VisionQA",
+  "description": "Интеллектуальный поиск визуальных регрессий на базе ИИ. Сравнение Baseline и Current макетов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
